@@ -2107,7 +2107,7 @@ main {
 @media (max-width: 379px) {
     main {
         height: 50vh;
-        margin-top: 130px;
+        margin-top: 0px;
     }
     
     .home-title-h2 {
